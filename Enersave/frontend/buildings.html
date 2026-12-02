@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enersave - Community Setup</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1>Community Setup</h1>
+        <p>Manage buildings, floors and utility meters</p>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Total Buildings</h3>
+        <p id="totalBuildings">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Total Floors</h3>
+        <p id="totalFloors">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Total Units</h3>
+        <p id="totalUnits">0</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Add New Building</h2>
+
+      <form id="buildingForm">
+        <input type="text" id="buildingName"
+          placeholder="Building name" required>
+
+        <input type="text" id="buildingLocation"
+          placeholder="Building location" required>
+
+        <input type="number" id="floorCount"
+          placeholder="Number of floors" min="1" required>
+
+        <input type="number" id="unitCount"
+          placeholder="Number of units" min="1" required>
+
+        <label class="meter-label">Meters Available</label>
+
+        <div class="meter-options">
+          <label><input type="checkbox" id="electricity" checked>
+            Electricity</label>
+
+          <label><input type="checkbox" id="water" checked>
+            Water</label>
+        </div>
+
+        <button type="submit">+ Add Building</button>
+      </form>
+    </section>
+
+    <section class="building-section">
+      <h2>Buildings</h2>
+      <div id="buildingList" class="building-grid"></div>
+    </section>
+  </div>
+
+  <script src="js/buildings.js"></script>
+</body>
+</html>

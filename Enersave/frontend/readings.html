@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enersave - Reading Entry</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="login.html">
+  <link rel="stylesheet" href="index.html">
+</head>
+<body>
+
+  <div class="page">
+    <header class="header">
+      <h1>Reading Entry</h1>
+      <p>Record electricity and water consumption</p>
+    </header>
+
+    <section class="form-section">
+      <h2>Add Meter Reading</h2>
+
+      <form id="readingForm">
+
+        <select id="buildingSelect" required>
+          <option value="">Select Building</option>
+          <option></option>
+        </select>
+
+        <select id="meterType" required>
+          <option value="">Select Meter Type</option>
+          <option value="Electricity">Electricity</option>
+          <option value="Water">Water</option>
+        </select>
+
+        <input type="number" id="previousReading"
+          placeholder="Previous Reading" min="0" step="any" required>
+
+        <input type="number" id="currentReading"
+          placeholder="Current Reading" min="0" step="any" required>
+
+        <input type="date" id="readingDate" required>
+
+        <button type="submit">Save Reading</button>
+      </form>
+    </section>
+
+
+    <section class="form-section">
+        <h2>Import Readings (CSV)</h2>
+
+        <p>Upload a CSV file containing utility readings.</p>
+
+        <form id="csvForm">
+            <input type="file" id="csvFile" accept=".csv" required>
+
+            <button type="submit">Import CSV</button>
+        </form>
+    </section>
+
+    <section class="building-section">
+      <h2>Saved Readings</h2>
+
+      <div id="readingList"></div>
+    </section>
+  </div>
+
+  <script src="js/readings.js"></script>
+</body>
+</html>
